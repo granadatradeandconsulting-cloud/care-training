@@ -24,7 +24,7 @@ app.use(express.json());
 
 // Variabili d'ambiente
 const API_KEY = process.env.RETELL_API_KEY || 'key_95c488d64b9f5824c3e166d7d1b4';
-const AGENT_ID = process.env.RETELL_AGENT_ID || 'agent_1e95822be7f824427c546f3405';
+const AGENT_ID = process.env.RETELL_AGENT_ID || 'agent_998f5fd6faf9996127b3e5be9e';
 const PORT = process.env.PORT || 3000;
 
 // Health check endpoint
